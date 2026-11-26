@@ -273,7 +273,6 @@ cat user.txt
 **Result:** `<FLAG_USER>`
 
 ---
-
 ## Privilege Escalation — GTFOBins `zip`
 
 ### Enumeration
@@ -367,5 +366,5 @@ cat root.txt
 - `gpg2john` + `john` (wordlist `rockyou.txt`) — cracking the GPG passphrase
 - `gpg` — key import and decryption
 - GTFOBins (`zip`) — privilege escalation
-
+.
 ---

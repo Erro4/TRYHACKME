@@ -4,24 +4,6 @@
 
 ---
 
-## Sumário
-
-- [Visão Geral](#-visão-geral)
-- [Ferramentas](#-ferramentas)
-- [Reconhecimento](#-reconhecimento)
-- [Enumeração Web](#-enumeração-web)
-- [Análise de Arquivos Estáticos](#-análise-de-arquivos-estáticos)
-- [Flag 1 — IDOR](#-flag-1--idor)
-- [Flag 2 — JWT Forgery](#-flag-2--jwt-forgery)
-- [Flag 3 — RFI + eval() → RCE](#-flag-3--rfi--eval--rce)
-- [Flag 4 — Reuso de Credencial → SSH](#-flag-4--reuso-de-credencial--ssh)
-- [Flag 5 — Script World-Writable → Root](#-flag-5--script-world-writable--root)
-- [Lições Aprendidas](#-lições-aprendidas)
-- [Remediação](#-remediação)
-- [Referências](#-referências)
-
----
-
 ## Visão Geral
 
 **Domino** é um laboratório web que encadeia cinco vulnerabilidades clássicas até o comprometimento total do host. Cada flag abre a porta da próxima, num fluxo típico de pentest web:

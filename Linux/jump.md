@@ -150,7 +150,7 @@ cat /home/dev_user/flag.txt
 **Flag:**
 
 ```
-THM{<**********>}
+THM{<****************>}
 ```
 
 ---

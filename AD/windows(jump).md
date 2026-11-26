@@ -56,8 +56,8 @@ Aceder a Public: smbclient //ip do alvo/Public -U 'guest%'
 Ler: cat welcome.txt
 
 * Conteúdo: 
-    Username: thmuser,
-		Password: Password1!
+    Username: ******,
+		Password: ********!
 
 ## Passo 4 — Acesso RDP como thmuser
 
@@ -68,7 +68,7 @@ xfreerdp /v:ip do alvo /u:thmuser /p:'Password1!' /cert:ignore /dynamic-resoluti
 dir C:\ /s /b | find "flag1.txt"
 type C:\Users\thmuser\Desktop\flag1.txt
 
-Flag 1: THM{5mb_cr3d5_1n_th3_5h4r3}
+Flag 1: THM{*****************}
 
 ## Passo 6 — Procurar Flag 2
 
@@ -92,13 +92,13 @@ Resultado: DefaultUserName REG_SZ notadmin, DefaultPassword REG_SZ P@ssw0rd!
 
 runas /user:PRIVESC\notadmin cmd.exe
 
-Password: P@ssw0rd!
+Password: ********
 
 ## Passo 10 — Flag 2
 
 type C:\Users\notadmin\Desktop\flag2.txt
 
-Flag 2: THM{w1nl0g0n_cr3ds_3xp0s3d}
+Flag 2: THM{***************}
 
 ## Passo 11 — Análise do serviço THMSvc
 
@@ -155,7 +155,7 @@ whoami
 cd C:\Users\svcadmin\Desktop
 type flag3.txt
 
-Flag 3: THM{svc4dm1n_4cc3ss}
+Flag 3: THM{************}
 
 ## Passo 18 — Escalação para SYSTEM
 Nota :  falta para fazer ...... 

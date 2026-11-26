@@ -42,7 +42,7 @@ nmap ─▶ API 8081 (Node.js) ─▶ Command Injection (backticks)
 
 ---
 
-##  Reconhecimento
+##  Recon
 
 ### Varredura de portas
 

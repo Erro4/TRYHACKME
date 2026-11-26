@@ -5,17 +5,6 @@
 > Use este material apenas para estudo. Testar sistemas sem autorização é crime.
 
 ---
-##  Visão Geral
-
-| Campo | Valor |
-|:------|:------|
-| **Máquina** | Operation Promotion |
-| **Plataforma** | TryHackMe |
-| **IP Alvo** | `<***.**.**.*>` |
-| **Hostname** | `recruitcorp` |
-| **Sistema Operacional** | Ubuntu (Linux) |
-| **Dificuldade** | Easy |
-| **Objetivo** | Obter acesso root e capturar as flags |
 
 A máquina simula o ambiente da empresa fictícia **RecruitCorp**, com uma aplicação web vulnerável e acesso SSH exposto. O caminho de exploração combina falhas clássicas de aplicação web com más práticas de configuração de sistema operacional, culminando em escalação de privilégio trivial via `sudo find`.
 
@@ -63,7 +52,7 @@ PORT    STATE SERVICE     VERSION
 
 ```bash
 gobuster dir -u http://<Ip>:80 \
-  -w ~/Desktop/Pentest/SecLists/Discovery/Web-Content/common.txt \
+  -w ~/usr/SecLists/Discovery/Web-Content/common.txt \
   -x .php,zip
 ```
 
@@ -379,7 +368,6 @@ THM{*************************}
 
 ---
 
-##  Lições Aprendidas
 
 ### Vulnerabilidades exploradas
 
